@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090912">
+    <title>SUBARU TUNING WALLPAPERS — Тюнингованные Subaru</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="header">
+        <a href="#" class="logo">
+            <span class="logo-icon">✦</span>
+            SUBARU<span class="logo-light"> WALLPAPERS</span>
+        </a>
+        <span class="header-label">ТЮНИНГ ГАЛЕРЕЯ</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-tag">
+                <span class="live-dot"></span>
+                КОЛЛЕКЦИЯ ТЮНИНГОВАННЫХ SUBARU
+            </div>
+
+            <h1>
+                TUNED<br>
+                <span class="gradient-text">SUBARU</span>
+                SPIRIT.
+            </h1>
+
+            <p class="hero-description">
+                Только тюнингованные Subaru: JDM-проекты, HKS, CUSCO, Auto Salon, Auto Messe и раллийные WRC-версии.
+            </p>
+
+            <div class="hero-stats">
+                <div>
+                    <strong id="heroCount">50</strong>
+                    <span>ОБОЕВ</span>
+                </div>
+                <div>
+                    <strong>FULL HD</strong>
+                    <span>КАЧЕСТВО</span>
+                </div>
+                <div>
+                    <strong>FREE</strong>
+                    <span>БЕСПЛАТНО</span>
+                </div>
+            </div>
+
+            <a href="#gallery" class="main-button">
+                Смотреть обои <span>↗</span>
+            </a>
+
+            <div class="hero-decoration">SUBARU / EST. 1953</div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+
+            <div class="section-heading">
+                <div>
+                    <span class="section-label">ТЮНИНГ КОЛЛЕКЦИЯ</span>
+                    <h2>Тюнинг <span class="gradient-text">галерея.</span></h2>
+                </div>
+                <span class="photo-count" id="photoCount">Загрузка...</span>
+            </div>
+
+            <div class="search-container">
+                <span class="search-icon">⌕</span>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Поиск: HKS, CUSCO, Widebody, WRC, BRZ..."
+                >
+                <span class="search-shortcut">ПОИСК</span>
+            </div>
+
+            <div class="filters" id="filters">
+                <button class="filter active" data-model="Все">Все тюнинг-проекты</button>
+                <button class="filter" data-model="WRX STI">WRX STI</button>
+                <button class="filter" data-model="Impreza">Impreza</button>
+                <button class="filter" data-model="BRZ">BRZ</button>
+                <button class="filter" data-model="Legacy">Legacy</button>
+                <button class="filter" data-model="Levorg">Levorg</button>
+                <button class="filter" data-model="WRC">WRC / Rally</button>
+            </div>
+
+            <div class="loading-state" id="loadingState">
+                <span class="spinner"></span>
+                <p>Загружаем тюнингованные Subaru...</p>
+            </div>
+
+            <div class="gallery" id="galleryGrid"></div>
+
+            <div class="empty-state" id="emptyState">
+                <span>⌕</span>
+                <h3>Ничего не найдено</h3>
+                <p>Попробуй изменить поисковый запрос.</p>
+            </div>
+
+            <div class="gallery-footer">
+                <span>SUBARU WALLPAPERS © 2026</span>
+                <span>СОЗДАНО ДЛЯ АВТОМОБИЛЬНЫХ ФАНАТОВ</span>
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="imageModal">
+        <button class="modal-close" id="closeModal" aria-label="Закрыть">✕</button>
+        <button class="modal-prev" id="prevImage" aria-label="Предыдущее фото">‹</button>
+        <div class="modal-content">
+            <img id="modalImage" alt="Subaru">
+            <div class="modal-info">
+                <div>
+                    <h3 id="modalTitle">SUBARU</h3>
+                    <p id="modalSubtitle">SUBARU WALLPAPERS</p>
+                </div>
+                <a href="#" id="downloadButton" download>
+                    Скачать обои ↓
+                </a>
+            </div>
+        </div>
+        <button class="modal-next" id="nextImage" aria-label="Следующее фото">›</button>
+    </div>
+
+    <footer class="footer">
+        <span>✦ SUBARU WALLPAPERS</span>
+        <span>DRIVE YOUR PASSION.</span>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+</html>
